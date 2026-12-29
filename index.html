@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SigilRift: Play preview</title>
+<meta name="robots" content="noindex"><link rel="icon" href="img/orb-ember.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="duel.css"><link rel="stylesheet" href="solo.css"></head>
+<body>
+<div id="game">
+  <header id="bar"><img src="img/menu-logo.webp" alt="SigilRift"><b class="tab">Play</b><span class="dim">Decks</span><span class="dim">Friends</span><span class="dim">Battles</span><span class="dim">Settings</span><i></i><span class="acc">Player <img src="img/face-kaelen.webp" alt=""></span></header>
+  <main id="view"></main>
+  <section id="duel" hidden>
+    <button id="leave" aria-label="Leave the lesson"><i></i></button><div id="phases"></div><div id="turnno"></div>
+    <div id="foe"></div><div id="foetray"></div><div id="rule"></div><div id="foepiles" class="piles"></div>
+    <div id="foerow" class="row"></div><div id="say" role="status"></div><div id="merow" class="row"></div>
+    <div id="mepiles" class="piles"></div><div id="hand" class="hand"></div><div id="me"></div><div id="metray"></div><div id="chips"></div><button id="end"></button>
+  </section>
+  <div id="tip" hidden></div>
+  <div id="over" hidden></div>
+</div>
+<footer lang="pt"><nav id="jump"></nav><p id="note"></p></footer>
+<script src="cards.js"></script><script src="table.js"></script><script src="isles.js"></script><script src="solo.js"></script>
+</body></html>
